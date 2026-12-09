@@ -1,0 +1,203 @@
+{
+  "summary": {
+    "total": 13,
+    "drafted": 12,
+    "clarified": 1,
+    "failed": 0,
+    "rubricPassed": 2,
+    "firstAttempt": 11,
+    "overallAvgConfidence": 0.9429166666666666
+  },
+  "results": [
+    {
+      "id": "saas-enterprise-onboarding",
+      "industry": "SaaS",
+      "outcome": "draft",
+      "attempts": 1,
+      "retrievedCount": 0,
+      "avgConfidence": 0.9624999999999999,
+      "clarificationQuestion": null,
+      "clarificationPlausible": false,
+      "rubricPassed": true,
+      "failedChecks": [],
+      "generationErrors": null
+    },
+    {
+      "id": "telecom-enterprise-line-provisioning",
+      "industry": "Telecom",
+      "outcome": "draft",
+      "attempts": 1,
+      "retrievedCount": 1,
+      "avgConfidence": 0.976,
+      "clarificationQuestion": null,
+      "clarificationPlausible": false,
+      "rubricPassed": false,
+      "failedChecks": [
+        "expected_role_keywords_present: missing: billing",
+        "expected_field_types_present: missing: file"
+      ],
+      "generationErrors": null
+    },
+    {
+      "id": "manufacturing-supplier-onboarding",
+      "industry": "Manufacturing",
+      "outcome": "draft",
+      "attempts": 1,
+      "retrievedCount": 0,
+      "avgConfidence": 0.9924999999999999,
+      "clarificationQuestion": null,
+      "clarificationPlausible": false,
+      "rubricPassed": false,
+      "failedChecks": [
+        "expected_field_types_present: missing: file"
+      ],
+      "generationErrors": null
+    },
+    {
+      "id": "logistics-carrier-contract",
+      "industry": "Logistics",
+      "outcome": "draft",
+      "attempts": 1,
+      "retrievedCount": 0,
+      "avgConfidence": 0.96,
+      "clarificationQuestion": null,
+      "clarificationPlausible": false,
+      "rubricPassed": false,
+      "failedChecks": [
+        "expected_field_types_present: missing: file"
+      ],
+      "generationErrors": null
+    },
+    {
+      "id": "healthcare-provider-credentialing",
+      "industry": "Healthcare",
+      "outcome": "draft",
+      "attempts": 2,
+      "retrievedCount": 0,
+      "avgConfidence": 0.944,
+      "clarificationQuestion": null,
+      "clarificationPlausible": false,
+      "rubricPassed": false,
+      "failedChecks": [
+        "expected_field_types_present: missing: file"
+      ],
+      "generationErrors": null
+    },
+    {
+      "id": "saas-smb-selfserve-no-approval",
+      "industry": "SaaS",
+      "outcome": "draft",
+      "attempts": 1,
+      "retrievedCount": 0,
+      "avgConfidence": 0.9500000000000001,
+      "clarificationQuestion": null,
+      "clarificationPlausible": false,
+      "rubricPassed": true,
+      "failedChecks": [],
+      "generationErrors": null
+    },
+    {
+      "id": "telecom-vague-underspecified",
+      "industry": "Telecom",
+      "outcome": "draft",
+      "attempts": 1,
+      "retrievedCount": 0,
+      "avgConfidence": 0.72,
+      "clarificationQuestion": null,
+      "clarificationPlausible": false,
+      "rubricPassed": false,
+      "failedChecks": [
+        "avg_confidence_appropriately_hedged: expected avg confidence <= 0.7 (text was ambiguous — overconfidence here is the failure mode), got 0.72"
+      ],
+      "generationErrors": null
+    },
+    {
+      "id": "manufacturing-complex-multi-gate",
+      "industry": "Manufacturing",
+      "outcome": "draft",
+      "attempts": 1,
+      "retrievedCount": 0,
+      "avgConfidence": 0.985,
+      "clarificationQuestion": null,
+      "clarificationPlausible": false,
+      "rubricPassed": false,
+      "failedChecks": [
+        "expected_field_types_present: missing: file"
+      ],
+      "generationErrors": null
+    },
+    {
+      "id": "logistics-single-stage-minimal",
+      "industry": "Logistics",
+      "outcome": "draft",
+      "attempts": 1,
+      "retrievedCount": 0,
+      "avgConfidence": 0.99,
+      "clarificationQuestion": null,
+      "clarificationPlausible": false,
+      "rubricPassed": false,
+      "failedChecks": [
+        "expected_field_types_present: missing: file"
+      ],
+      "generationErrors": null
+    },
+    {
+      "id": "healthcare-boundary-word-count-short",
+      "industry": "Healthcare",
+      "outcome": "draft",
+      "attempts": 1,
+      "retrievedCount": 0,
+      "avgConfidence": 0.945,
+      "clarificationQuestion": null,
+      "clarificationPlausible": false,
+      "rubricPassed": false,
+      "failedChecks": [
+        "expected_field_types_present: missing: file"
+      ],
+      "generationErrors": null
+    },
+    {
+      "id": "saas-partner-channel-onboarding",
+      "industry": "SaaS",
+      "outcome": "draft",
+      "attempts": 1,
+      "retrievedCount": 0,
+      "avgConfidence": 0.94,
+      "clarificationQuestion": null,
+      "clarificationPlausible": false,
+      "rubricPassed": false,
+      "failedChecks": [
+        "expected_field_types_present: missing: file"
+      ],
+      "generationErrors": null
+    },
+    {
+      "id": "manufacturing-warranty-claims",
+      "industry": "Manufacturing",
+      "outcome": "draft",
+      "attempts": 1,
+      "retrievedCount": 0,
+      "avgConfidence": 0.9500000000000001,
+      "clarificationQuestion": null,
+      "clarificationPlausible": false,
+      "rubricPassed": false,
+      "failedChecks": [
+        "expected_field_types_present: missing: file"
+      ],
+      "generationErrors": null
+    },
+    {
+      "id": "saas-multi-product-ambiguous-branching",
+      "industry": "SaaS",
+      "outcome": "needs_clarification",
+      "attempts": 1,
+      "retrievedCount": 0,
+      "avgConfidence": null,
+      "clarificationQuestion": "Should project-management-only, time-tracking-only, and bundle customers use one shared onboarding journey with product-specific fields, or should each follow a distinct stage sequence/branch? If distinct, please outline the intended stages for each product type.",
+      "clarificationPlausible": true,
+      "rubricPassed": null,
+      "failedChecks": [],
+      "generationErrors": null
+    }
+  ]
+}
